@@ -609,20 +609,19 @@ window.switchLevelTab = function(lvl) {
     if (typeof BADGE_INFO !== 'undefined' && typeof SVG_ICONS !== 'undefined') {
         
         const badgesByLevel = {
-            0: ['inarrestabile', 'scheggia', 'fenice', 'infallibile', 'conquistatore'],
-            1: ['veterano', 'maratoneta', 'inarrestabile', 'scheggia', 'infermiere', 'fenice', 'esploratore_esotico', 'lucido', 'secondacasa', 'blacklist', 'hub', 'infallibile', 'conquistatore', 'magellano', 'pendolare', 'rotta', 'ascensione'],
-            2: ['veterano', 'maratoneta', 'inarrestabile', 'scheggia', 'infermiere', 'fenice', 'esploratore_esotico', 'lucido', 'secondacasa', 'blacklist', 'hub', 'infallibile', 'conquistatore', 'magellano', 'pendolare', 'rotta', 'ascensione'],
-            3: ['veterano', 'maratoneta', 'inarrestabile', 'scheggia', 'infermiere', 'fenice', 'lucido', 'secondacasa', 'blacklist', 'hub', 'infallibile', 'conquistatore', 'cyborg', 'magellano', 'pendolare', 'rotta', 'ascensione'],
-            4: ['veterano', 'maratoneta', 'inarrestabile', 'scheggia', 'infermiere', 'fenice', 'fotofinish', 'grazia', 'cecchino', 'secondacasa', 'blacklist', 'hub', 'infallibile', 'conquistatore', 'cyborg', 'magellano', 'pendolare', 'rotta', 'ascensione'],
-            5: ['veterano', 'maratoneta', 'inarrestabile', 'scheggia', 'fotofinish', 'grazia', 'esploratore_esotico', 'cecchino', 'lucido', 'infallibile'],
-            6: ['scheggia', 'highlander', 'artificiere', 'sangue_freddo', 'decollo_fallito'],
-            7: ['veterano', 'maratoneta', 'inarrestabile', 'scheggia', 'infermiere', 'fenice', 'fotofinish', 'cecchino', 'lucido', 'secondacasa', 'blacklist', 'hub', 'infallibile', 'conquistatore', 'cyborg', 'sestosenso', 'magellano', 'pendolare', 'rotta'],
-            8: ['vendicatore']
-        };
+                0: ['inarrestabile', 'scheggia', 'fenice', 'infallibile'],
+                1: ['veterano', 'maratoneta', 'inarrestabile', 'scheggia', 'infermiere', 'fenice', 'esploratore_esotico', 'lucido', 'secondacasa', 'blacklist', 'hub', 'infallibile', 'overbooking'],
+                2: ['veterano', 'maratoneta', 'inarrestabile', 'scheggia', 'infermiere', 'fenice', 'esploratore_esotico', 'lucido', 'secondacasa', 'blacklist', 'hub', 'infallibile', 'overbooking'],
+                3: ['veterano', 'maratoneta', 'inarrestabile', 'scheggia', 'infermiere', 'fenice', 'lucido', 'secondacasa', 'blacklist', 'hub', 'infallibile', 'cyborg', 'overbooking'],
+                4: ['veterano', 'maratoneta', 'inarrestabile', 'scheggia', 'infermiere', 'fenice', 'fotofinish', 'grazia', 'cecchino', 'secondacasa', 'blacklist', 'hub', 'infallibile', 'cyborg'],
+                5: ['veterano', 'maratoneta', 'inarrestabile', 'scheggia', 'fotofinish', 'grazia', 'esploratore_esotico', 'cecchino', 'lucido', 'infallibile', 'overbooking'],
+                6: ['scheggia', 'highlander', 'artificiere', 'sangue_freddo', 'decollo_fallito'],
+                7: ['veterano', 'maratoneta', 'inarrestabile', 'scheggia', 'infermiere', 'fenice', 'fotofinish', 'cecchino', 'lucido', 'secondacasa', 'blacklist', 'hub', 'infallibile', 'cyborg', 'sestosenso', 'overbooking'],
+                8: ['vendicatore']
+            };
 
-        // Legge sia i trofei della carriera globale sia quelli isolati del livello
-        let globalUserB = JSON.parse(localStorage.getItem('geoQuizBadges')) || {};
-        let sandboxUserB = JSON.parse(localStorage.getItem('geoQuizBadges_L' + lvl)) || {};
+        // Legge ESCLUSIVAMENTE i trofei sbloccati in questo specifico livello
+       	let levelUserB = JSON.parse(localStorage.getItem('geoQuizBadges_L' + lvl)) || {};
         let expectedBadges = badgesByLevel[lvl] || [];
 
         expectedBadges.forEach(badgeId => {
@@ -631,46 +630,45 @@ window.switchLevelTab = function(lvl) {
             let info = BADGE_INFO[badgeId];
             if (!info) return;
 
-            // Capisce da quale blocco di memoria pescare il risultato
-            let isSandboxBadge = [0, 5, 6, 8].includes(lvl);
-            if (isSandboxBadge && ['vendicatore', 'highlander', 'artificiere', 'sangue_freddo', 'decollo_fallito'].includes(badgeId)) {
-                isSandboxBadge = false; 
-            }
+            let recordItem = levelUserB[badgeId];
+                let count = typeof recordItem === 'object' && recordItem !== null ? recordItem.valore : recordItem;
+                let extra = typeof recordItem === 'object' && recordItem !== null ? recordItem.extra : null;
+                
+                let isUnlocked = count !== undefined && count !== 0 && count !== 9999;
+                
+                if (!isUnlocked) return;
 
-            let count = isSandboxBadge ? sandboxUserB[badgeId] : globalUserB[badgeId];
-            let isUnlocked = count !== undefined && count !== 0 && count !== 9999;
-            
-            // SE NON È SBLOCCATO, SALTA E NON LO DISEGNA
-            if (!isUnlocked) return;
+                let tier = 0;
+                let color = "#333"; 
+                let bgColor = "transparent";
+                let borderColor = "#333";
+                
+                if (info.isSpecial) {
+                    tier = 4;
+                    color = "#4fc3f7"; borderColor = "#4fc3f7"; bgColor = "rgba(79, 195, 247, 0.08)";
+                } else if (info.isInverse) {
+                    if (count <= info.tiers[2]) { tier = 3; color = "#ffd700"; borderColor = "#ffd700"; bgColor = "rgba(255, 215, 0, 0.08)"; }
+                    else if (count <= info.tiers[1]) { tier = 2; color = "#c0c0c0"; borderColor = "#c0c0c0"; bgColor = "rgba(192, 192, 192, 0.08)"; }
+                    else if (count <= info.tiers[0]) { tier = 1; color = "#cd7f32"; borderColor = "#cd7f32"; bgColor = "rgba(205, 127, 50, 0.08)"; }
+                } else {
+                    if (count >= info.tiers[2]) { tier = 3; color = "#ffd700"; borderColor = "#ffd700"; bgColor = "rgba(255, 215, 0, 0.08)"; }
+                    else if (count >= info.tiers[1]) { tier = 2; color = "#c0c0c0"; borderColor = "#c0c0c0"; bgColor = "rgba(192, 192, 192, 0.08)"; }
+                    else if (count >= info.tiers[0]) { tier = 1; color = "#cd7f32"; borderColor = "#cd7f32"; bgColor = "rgba(205, 127, 50, 0.08)"; }
+                }
 
-            let tier = 0;
-            let color = "#333"; 
-            let bgColor = "transparent";
-            let borderColor = "#333";
-            
-            if (info.isSpecial) {
-                tier = 4;
-                color = "#4fc3f7"; borderColor = "#4fc3f7"; bgColor = "rgba(79, 195, 247, 0.08)";
-            } else if (info.isInverse) {
-                if (count <= info.tiers[2]) { tier = 3; color = "#ffd700"; borderColor = "#ffd700"; bgColor = "rgba(255, 215, 0, 0.08)"; }
-                else if (count <= info.tiers[1]) { tier = 2; color = "#c0c0c0"; borderColor = "#c0c0c0"; bgColor = "rgba(192, 192, 192, 0.08)"; }
-                else if (count <= info.tiers[0]) { tier = 1; color = "#cd7f32"; borderColor = "#cd7f32"; bgColor = "rgba(205, 127, 50, 0.08)"; }
-            } else {
-                if (count >= info.tiers[2]) { tier = 3; color = "#ffd700"; borderColor = "#ffd700"; bgColor = "rgba(255, 215, 0, 0.08)"; }
-                else if (count >= info.tiers[1]) { tier = 2; color = "#c0c0c0"; borderColor = "#c0c0c0"; bgColor = "rgba(192, 192, 192, 0.08)"; }
-                else if (count >= info.tiers[0]) { tier = 1; color = "#cd7f32"; borderColor = "#cd7f32"; bgColor = "rgba(205, 127, 50, 0.08)"; }
-            }
-
-            let recordText = "SBLOCCATO";
-            if (info.isSpecial) recordText = "SBLOCCATO";
-            else if (badgeId === 'scheggia') recordText = `RECORD: ${count}s`;
-            else if (badgeId === 'highlander') {
-                if (count === 1) recordText = "RECORD: SPRINT";
-                else if (count === 2) recordText = "RECORD: ONU";
-                else if (count === 3) recordText = "RECORD: GLOBALE";
-            }
-            else recordText = `RECORD: ${count}`;
-
+                // FORMATTAZIONE RECORD CON IL NOME DELLA NAZIONE
+                let recordText = "SBLOCCATO";
+                if (info.isSpecial) {
+                    recordText = extra ? `(${extra})` : "SBLOCCATO";
+                } else if (badgeId === 'scheggia') {
+                    recordText = `RECORD: ${count}s`;
+                } else if (badgeId === 'highlander') {
+                    if (count === 1) recordText = "RECORD: SPRINT";
+                    else if (count === 2) recordText = "RECORD: ONU";
+                    else if (count === 3) recordText = "RECORD: GLOBALE";
+                } else {
+                    recordText = extra ? `${count} (${extra})` : `RECORD: ${count}`;
+                }
             badgeHtml += `
             <div style="margin-top:6px;">
                 <div style="border-left:4px solid ${borderColor}; background-color: ${bgColor}; padding:8px 12px; display:flex; justify-content:space-between; align-items:center; border-radius:4px; border:1px solid #333;">

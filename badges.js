@@ -19,7 +19,7 @@ const SVG_ICONS = {
     blacklist: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line></svg>`,
     hub: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>`,
     rotta: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle><line x1="4" y1="4" x2="20" y2="20"></line></svg>`,
-    pendolare: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12A10 10 0 0 0 12 2v4a6 6 0 0 1 6 6h4z"></path><path d="M2 12a10 10 0 0 0 10 10v-4a6 6 0 0 1-6-6H2z"></path><polyline points="2 7 2 12 7 12"></polyline><polyline points="22 17 22 12 17 12"></polyline></svg>`,
+    pendolare: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12A10 10 0 0 0 12 2v4a6 6 0 0 1 6 6h4z"></path><path d="M2 12a10 10 0 0 0 10 10v-4a6 6 0 0 1-6-6H2z"></path><polyline points="2 7 2 12 7 12"></polyline><polyline points="22 17 22 17 22 12 17 12"></polyline></svg>`,
     magellano: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path><path d="M2 12h20"></path></svg>`,
     ascensione: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3l4 8 5-5 5 15H2L8 3z"></path></svg>`,
     cecchino: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>`,
@@ -27,6 +27,7 @@ const SVG_ICONS = {
     artificiere: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12a10 10 0 0 1 10-10 10 10 0 0 1 10 10"></path><path d="M12 12v6"></path><path d="M8 16h8"></path><circle cx="12" cy="22" r="2"></circle><path d="M12 2l2-2"></path></svg>`,
     highlander: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9.5 9L14.5 14"></path><path d="M14.5 9L9.5 14"></path></svg>`,
     sangue_freddo: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"></line><line x1="12" y1="2" x2="15" y2="6"></line><line x1="12" y1="2" x2="9" y2="6"></line><line x1="12" y1="22" x2="15" y2="18"></line><line x1="12" y1="22" x2="9" y2="18"></line><line x1="20.66" y1="7" x2="3.34" y2="17"></line><line x1="20.66" y1="7" x2="17.196" y2="10"></line><line x1="20.66" y1="7" x2="17.196" y2="4"></line><line x1="3.34" y1="17" x2="6.804" y2="14"></line><line x1="3.34" y1="17" x2="6.804" y2="20"></line><line x1="3.34" y1="7" x2="20.66" y2="17"></line><line x1="3.34" y1="7" x2="6.804" y2="10"></line><line x1="3.34" y1="7" x2="6.804" y2="4"></line><line x1="20.66" y1="17" x2="17.196" y2="14"></line><line x1="20.66" y1="17" x2="17.196" y2="20"></line></svg>`,
+    overbooking: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>`,
     decollo_fallito: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"></polyline><polyline points="17 18 23 18 23 12"></polyline></svg>`
 };
 
@@ -55,8 +56,9 @@ const BADGE_INFO = {
     sestosenso: { title: "Volo alla Cieca", flavor: "Navighi a intuito senza guardare.", req: "Ottieni la Vittoria Leggendaria (10.000 pt) nel Livello 7.", tiers: [1, 1, 1], isSpecial: true, isSecret: true },	
     magellano: { title: "Giro del Mondo", flavor: "Hai visto ogni angolo del pianeta.", req: "Usa ogni singola nazione del gioco nel corso della tua carriera.", tiers: [1, 4, 10] },
     pendolare: { title: "Pendolare", flavor: "Fai sempre la stessa strada.", req: "Usa la stessa nazione in più partite consecutive.", tiers: [3, 7, 20] },
-    rotta: { title: "Rotta Abbandonata", flavor: "Quell'aeroporto ha chiuso i battenti.", req: "Ignora la stessa nazione per 10 partite consecutive.", tiers: [1, 1, 1], isSpecial: true },
+    rotta: { title: "Rotta Abbandonata", flavor: "Quell'aeroporto ha chiuso i battenti.", req: "Ignora la stessa nazione per 15 partite consecutive.", tiers: [1, 1, 1], isSpecial: true },
     vendicatore: { title: "Visto Rinnovato", flavor: "La burocrazia è sistemata.", req: "Azzera i debiti all'interno di una singola sessione di Recupero.", tiers: [4, 8, 14] },
+    overbooking: { title: "Overbooking", flavor: "Tutti i posti sono già occupati.", req: "Ricevi un malus pigrizia inevitabile perché avevi già usato tutte le risposte valide.", tiers: [1, 2, 5] },
     ascensione: { title: "Ascensione Geografica", flavor: "Hai scalato l'Olimpo della perfezione.", req: "Vinci i Livelli 1, 2, 3 e 4 senza mai commettere un singolo errore.", tiers: [1, 1, 1], isSpecial: true, isSecret: true }
 };
 
@@ -105,13 +107,13 @@ Object.values(CONQUISTE_AREE).forEach(data => {
 let userBadges = JSON.parse(localStorage.getItem('geoQuizBadges')) || {};
 
 window.checkBadges = function(gameData) {
-    let { currentLevel, esatte, isVictory, debitiIniziali, debitiRimasti, bestStreak, avgTime, fotofinish, grazie, cuori, domandeTotali, hasDejavu, erroriTotali, bestStreakOneLife, punteggio, maxVoloDiLinea, maxBlacklist, top1UsataVal, top1IgnorataVal, maxPendolare, maxRotta, risposteEsotiche, sprintBombaExtremis, maxSerieFulminea, totaleNazioni } = gameData;
+    let { currentLevel, esatte, isVictory, debitiIniziali, debitiRimasti, bestStreak, avgTime, fotofinish, grazie, cuori, domandeTotali, hasDejavu, erroriTotali, bestStreakOneLife, punteggio, maxVoloDiLinea, maxBlacklist, top1UsataVal, top1IgnorataVal, maxPendolare, maxRotta, risposteEsotiche, sprintBombaExtremis, maxSerieFulminea, totaleNazioni, forcedMalusCount } = gameData;
     let sessionEarned = []; 
     let storicoAggiornato = false;
 
-    const assegnaTier = (id, rawValue, tier, motivo, isInverse = false, isCumulative = false) => {
+    // Aggiunto parametro "extraData" per salvare il nome della nazione
+    const assegnaTier = (id, rawValue, tier, motivo, isInverse = false, extraData = null) => {
         let isSandbox = [0, 5, 6, 8].includes(currentLevel);
-        // I trofei esclusivi L6 e Vendicatore si salvano nel Globale, anche se nascono nei Sandbox
         if (isSandbox && ['vendicatore', 'highlander', 'artificiere', 'sangue_freddo', 'decollo_fallito'].includes(id)) {
             isSandbox = false; 
         }
@@ -119,16 +121,26 @@ window.checkBadges = function(gameData) {
         let info = BADGE_INFO[id];
         if (!info) return; 
 
-        // Scegliamo dove leggere/salvare il trofeo: Globale o Isolato per Livello
-        let targetCache = isSandbox ? (JSON.parse(localStorage.getItem('geoQuizBadges_L' + currentLevel)) || {}) : userBadges;
+        // 1. Salvataggio isolato per il singolo livello (vale per TUTTI i livelli)
+        let lvlKey = 'geoQuizBadges_L' + currentLevel;
+        let lvlCache = JSON.parse(localStorage.getItem(lvlKey)) || {};
+        let oldLvlRec = lvlCache[id];
+        let oldLvlVal = typeof oldLvlRec === 'object' && oldLvlRec !== null ? oldLvlRec.valore : oldLvlRec;
+        let currentLvlBest = oldLvlVal !== undefined ? oldLvlVal : (isInverse ? 9999 : 0);
 
+        if ((!isInverse && rawValue > currentLvlBest) || (isInverse && rawValue < currentLvlBest)) {
+            lvlCache[id] = extraData ? { valore: rawValue, extra: extraData } : rawValue;
+            localStorage.setItem(lvlKey, JSON.stringify(lvlCache));
+        }
+
+        // 2. Calcolo tag "NUOVO" e aggiornamento Medagliere Globale
+        let oldRecord = isSandbox ? oldLvlRec : userBadges[id];
+        let oldVal = typeof oldRecord === 'object' && oldRecord !== null ? oldRecord.valore : oldRecord;
         let oldTier = 0;
-        let oldVal = targetCache[id];
 
         if (oldVal !== undefined && oldVal !== 9999 && oldVal !== 0) {
-            if (info.isSpecial) {
-                oldTier = 4;
-            } else if (isInverse) {
+            if (info.isSpecial) oldTier = 4;
+            else if (isInverse) {
                 if (oldVal <= info.tiers[2]) oldTier = 3;
                 else if (oldVal <= info.tiers[1]) oldTier = 2;
                 else if (oldVal <= info.tiers[0]) oldTier = 1;
@@ -139,26 +151,12 @@ window.checkBadges = function(gameData) {
             }
         }
 
-        let isNewTier = false;
-        if (tier > oldTier) {
-            isNewTier = true; // Questo fa finalmente apparire la targhetta "NUOVO"!
-        }
+        let isNewTier = (tier > oldTier);
 
-        let currentBest = oldVal !== undefined ? oldVal : (isInverse ? 9999 : 0);
-        let updated = false;
-        
-        if (isCumulative) {
-            targetCache[id] = currentBest + rawValue;
-            updated = true;
-        } else if ((!isInverse && rawValue > currentBest) || (isInverse && rawValue < currentBest)) {
-            targetCache[id] = rawValue;
-            updated = true;
-        }
-
-        if (updated) {
-            if (isSandbox) {
-                localStorage.setItem('geoQuizBadges_L' + currentLevel, JSON.stringify(targetCache));
-            } else {
+        if (!isSandbox) {
+            let currentBest = oldVal !== undefined ? oldVal : (isInverse ? 9999 : 0);
+            if ((!isInverse && rawValue > currentBest) || (isInverse && rawValue < currentBest)) {
+                userBadges[id] = extraData ? { valore: rawValue, extra: extraData } : rawValue;
                 storicoAggiornato = true;
             }
         }
@@ -166,28 +164,28 @@ window.checkBadges = function(gameData) {
         sessionEarned.push({ id, tier, motivo, isNewTier }); 
     };
 
-    // VETERANO (Passaporto Pieno): L1, L2, L3, L4, L7
+    // VETERANO
     if ([1, 2, 3, 4, 7].includes(currentLevel)) {
         if (domandeTotali >= 150) assegnaTier('veterano', domandeTotali, 3, "Giocate 150 domande");
         else if (domandeTotali >= 80) assegnaTier('veterano', domandeTotali, 2, "Giocate 80 domande");
         else if (domandeTotali > 35) assegnaTier('veterano', domandeTotali, 1, "Giocate almeno 35 domande");
     }
 
-    // MARATONETA (Millemiglia): L1, L2, L3, L4, L5, L7
+    // MARATONETA
     if ([1, 2, 3, 4, 5, 7].includes(currentLevel)) {
         if (esatte >= 60) assegnaTier('maratoneta', esatte, 3, "Superate le 60 risposte");
         else if (esatte >= 30) assegnaTier('maratoneta', esatte, 2, "Superate le 30 risposte");
         else if (esatte >= 15) assegnaTier('maratoneta', esatte, 1, "Superate le 15 risposte");
     }
 
-    // INARRESTABILE (Senza Scalo): L0, L1, L2, L3, L4, L5, L7
+    // INARRESTABILE
     if ([0, 1, 2, 3, 4, 5, 7].includes(currentLevel)) {
         if (bestStreak >= 50) assegnaTier('inarrestabile', bestStreak, 3, "Serie di 50 risposte");
         else if (bestStreak >= 30) assegnaTier('inarrestabile', bestStreak, 2, "Serie di 30 risposte");
         else if (bestStreak >= 15) assegnaTier('inarrestabile', bestStreak, 1, "Serie di 15 risposte");
     }
 
-    // SCHEGGIA (Teletrasporto): L0, L1, L2, L3, L4, L5, L6, L7
+    // SCHEGGIA
     if ([0, 1, 2, 3, 4, 5, 6, 7].includes(currentLevel) && esatte >= 10 && avgTime > 0) {
         if (currentLevel === 0) {
             if (avgTime <= 1.5) assegnaTier('scheggia', avgTime, 3, "Tempo medio ≤ 1.5s (Lv0)", true);
@@ -200,42 +198,42 @@ window.checkBadges = function(gameData) {
         }
     }
 
-    // INFERMIERE (Assicurazione di Viaggio): L1, L2, L3, L4, L7
+    // INFERMIERE
     if ([1, 2, 3, 4, 7].includes(currentLevel)) {
         if (cuori >= 10) assegnaTier('infermiere', cuori, 3, "Guadagnati 10 cuori extra");
         else if (cuori >= 5) assegnaTier('infermiere', cuori, 2, "Guadagnati 5 cuori extra");
         else if (cuori >= 3) assegnaTier('infermiere', cuori, 1, "Guadagnati 3 cuori extra");
     }
     
-    // FENICE (Sopravvissuto): L0, L1, L2, L3, L4, L7
+    // FENICE
     if ([0, 1, 2, 3, 4, 7].includes(currentLevel)) {
         if (bestStreakOneLife >= 10) assegnaTier('fenice', bestStreakOneLife, 3, "Serie di 10 con 1 sola vita");
         else if (bestStreakOneLife >= 5) assegnaTier('fenice', bestStreakOneLife, 2, "Serie di 5 con 1 sola vita");
         else if (bestStreakOneLife >= 3) assegnaTier('fenice', bestStreakOneLife, 1, "Serie di 3 con 1 sola vita");
     }
 
-    // FOTOFINISH (Scatto al Gate): L4, L5
+    // FOTOFINISH
     if ([4, 5].includes(currentLevel) && esatte >= 10) {
         if (fotofinish >= 5) assegnaTier('fotofinish', fotofinish, 3, "Salvataggi in extremis: 5");
         else if (fotofinish >= 3) assegnaTier('fotofinish', fotofinish, 2, "Salvataggi in extremis: 3");
         else if (fotofinish >= 1) assegnaTier('fotofinish', fotofinish, 1, "Salvataggi in extremis: 1");
     }
 
-    // GRAZIA (Viaggio in Solitaria): L4, L5
+    // GRAZIA
     if ([4, 5].includes(currentLevel) && esatte >= 40) {
         if (grazie <= 0) assegnaTier('grazia', grazie, 3, "Nessuna grazia ricevuta", true);
         else if (grazie <= 1) assegnaTier('grazia', grazie, 2, "Solo 1 grazia ricevuta", true);
         else if (grazie <= 2) assegnaTier('grazia', grazie, 1, "Meno di 3 grazie ricevute", true);
     }
 
-    // ESPLORATORE ESOTICO: L1, L2, L5
+    // ESPLORATORE ESOTICO
     if ([1, 2, 5].includes(currentLevel) && risposteEsotiche) {
         if (risposteEsotiche >= 20) assegnaTier('esploratore_esotico', risposteEsotiche, 3, "Inserite 20 nazioni di Livello superiore");
         else if (risposteEsotiche >= 15) assegnaTier('esploratore_esotico', risposteEsotiche, 2, "Inserite 15 nazioni di Livello superiore");
         else if (risposteEsotiche >= 10) assegnaTier('esploratore_esotico', risposteEsotiche, 1, "Inserite 10 nazioni di Livello superiore");
     }
 
-    // CECCHINO (Sestante d'oro): L4, L5, L7
+    // CECCHINO
     if ([4, 5, 7].includes(currentLevel)) {
         let perfectCombosCount = 0;
         if (typeof debugGameLog !== 'undefined') {
@@ -247,32 +245,75 @@ window.checkBadges = function(gameData) {
         else if (perfectCombosCount >= 2) assegnaTier('cecchino', perfectCombosCount, 1, "2 Combo Perfette (400/500pt)");
     }
 
-    // LUCIDO (GPS Umano): L1, L2, L3, L7
+    // LUCIDO
     if ([1, 2, 3, 7].includes(currentLevel) && !hasDejavu && domandeTotali >= 50) {
         assegnaTier('lucido', 1, 4, "Nessun malus dejavu in 50+ domande");
     }
 
-    // SECONDA CASA, BLACKLIST, HUB, ROTTA, PENDOLARE: L1, L2, L3, L4, L7
-    if ([1, 2, 3, 4, 7].includes(currentLevel)) {
-        if (maxVoloDiLinea >= 10) assegnaTier('secondacasa', maxVoloDiLinea, 3, "Nazione usata 10 volte");
-        else if (maxVoloDiLinea >= 7) assegnaTier('secondacasa', maxVoloDiLinea, 2, "Nazione usata 7 volte");
-        else if (maxVoloDiLinea >= 4) assegnaTier('secondacasa', maxVoloDiLinea, 1, "Nazione usata 4 volte");
+    // OVERBOOKING
+    if ([1, 2, 3, 5, 7].includes(currentLevel) && forcedMalusCount) {
+        if (forcedMalusCount >= 5) assegnaTier('overbooking', forcedMalusCount, 3, "Malus inevitabile 5 volte in partita");
+        else if (forcedMalusCount >= 2) assegnaTier('overbooking', forcedMalusCount, 2, "Malus inevitabile 2 volte in partita");
+        else if (forcedMalusCount >= 1) assegnaTier('overbooking', forcedMalusCount, 1, "Malus inevitabile in partita");
+    }
 
-        if (maxBlacklist >= 10) assegnaTier('blacklist', maxBlacklist, 3, "Nazione ignorata 10 volte");
-        else if (maxBlacklist >= 7) assegnaTier('blacklist', maxBlacklist, 2, "Nazione ignorata 7 volte");
-        else if (maxBlacklist >= 4) assegnaTier('blacklist', maxBlacklist, 1, "Nazione ignorata 4 volte");
+    // SECONDA CASA, BLACKLIST, HUB, ROTTA, PENDOLARE
+    if ([1, 2, 3, 4, 7].includes(currentLevel)) {
+        
+        // Funzione per estrarre la sigla e convertirla in Nome Nazione
+        let estraiNome = (nazioniCountObj, maxVal) => {
+            if (!nazioniCountObj || maxVal === 0) return null;
+            let sigla = Object.keys(nazioniCountObj).find(key => nazioniCountObj[key] === maxVal);
+            if (!sigla) return null;
+            let n = globalDb.find(c => c.sigla === sigla || c.nome === sigla);
+            return n ? n.nome.replace(/\*/g, '').toUpperCase() : sigla.toUpperCase();
+        };
+
+        // Estrazione nomi singola partita
+        let topUsataNome = estraiNome(gameData.nazioniDigitateCount, maxVoloDiLinea);
+        let topIgnorataNome = estraiNome(gameData.nazioniIgnorateCount, maxBlacklist);
+        
+        // Passiamo l'ultimo parametro (topUsataNome) a localStorage per la Bacheca Globale, 
+        // ma manteniamo la stringa descrittiva fissa per non sporcare il Game Over
+        if (maxVoloDiLinea >= 10) assegnaTier('secondacasa', maxVoloDiLinea, 3, "Nazione usata 10 volte", false, topUsataNome);
+        else if (maxVoloDiLinea >= 7) assegnaTier('secondacasa', maxVoloDiLinea, 2, "Nazione usata 7 volte", false, topUsataNome);
+        else if (maxVoloDiLinea >= 4) assegnaTier('secondacasa', maxVoloDiLinea, 1, "Nazione usata 4 volte", false, topUsataNome);
+
+        if (maxBlacklist >= 10) assegnaTier('blacklist', maxBlacklist, 3, "Nazione ignorata 10 volte", false, topIgnorataNome);
+        else if (maxBlacklist >= 7) assegnaTier('blacklist', maxBlacklist, 2, "Nazione ignorata 7 volte", false, topIgnorataNome);
+        else if (maxBlacklist >= 4) assegnaTier('blacklist', maxBlacklist, 1, "Nazione ignorata 4 volte", false, topIgnorataNome);
 
         if (top1UsataVal >= 5 && top1UsataVal >= (top1IgnorataVal * 2)) {
-            assegnaTier('hub', 1, 3, "Top 1 usata DOPPIA rispetto alla Top 1 ignorata");
+            assegnaTier('hub', 1, 3, "Top 1 usata DOPPIA rispetto alla Top 1 ignorata", false, topUsataNome);
         }
 
-        if (maxRotta >= 10) {
-            assegnaTier('rotta', 1, 3, "Nazione ignorata in 10 partite consecutive");
+        // Estrazione nomi per le serie storiche (Pendolare e Rotta)
+        let nationStreaks = JSON.parse(localStorage.getItem('geoQuizNationStreaks')) || {};
+        let topPendolareNome = null;
+        let topRottaNome = null;
+        for (let s in nationStreaks) {
+            if (maxPendolare > 0 && nationStreaks[s].inserted === maxPendolare && gameData.nazioniDigitateCount && gameData.nazioniDigitateCount[s]) {
+                let nz = globalDb.find(c => c.sigla === s);
+                topPendolareNome = nz ? nz.nome.replace(/\*/g, '').toUpperCase() : s;
+            }
+            if (maxRotta > 0 && nationStreaks[s].ignored === maxRotta && (!gameData.nazioniDigitateCount || !gameData.nazioniDigitateCount[s])) {
+                let nz = globalDb.find(c => c.sigla === s);
+                topRottaNome = nz ? nz.nome.replace(/\*/g, '').toUpperCase() : s;
+            }
         }
 
-        if (maxPendolare >= 20) assegnaTier('pendolare', maxPendolare, 3, "Nazione usata in 20 partite consecutive");
-        else if (maxPendolare >= 7) assegnaTier('pendolare', maxPendolare, 2, "Nazione usata in 7 partite consecutive");
-        else if (maxPendolare >= 3) assegnaTier('pendolare', maxPendolare, 1, "Nazione usata in 3 partite consecutive");
+        let strRotta = topRottaNome ? `Nazione ignorata in 15 partite consecutive (${topRottaNome})` : "Nazione ignorata in 15 partite consecutive";
+        if (maxRotta >= 15) {
+            assegnaTier('rotta', 1, 3, strRotta, false, topRottaNome);
+        }
+
+        let strPend20 = topPendolareNome ? `Nazione usata in 20 partite consecutive (${topPendolareNome})` : "Nazione usata in 20 partite consecutive";
+        let strPend7 = topPendolareNome ? `Nazione usata in 7 partite consecutive (${topPendolareNome})` : "Nazione usata in 7 partite consecutive";
+        let strPend3 = topPendolareNome ? `Nazione usata in 3 partite consecutive (${topPendolareNome})` : "Nazione usata in 3 partite consecutive";
+
+        if (maxPendolare >= 20) assegnaTier('pendolare', maxPendolare, 3, strPend20, false, topPendolareNome);
+        else if (maxPendolare >= 7) assegnaTier('pendolare', maxPendolare, 2, strPend7, false, topPendolareNome);
+        else if (maxPendolare >= 3) assegnaTier('pendolare', maxPendolare, 1, strPend3, false, topPendolareNome);
     }
     
     // TROFEI REGIONALI (Aree): L1, L2, L3, L4, L5, L7
@@ -410,7 +451,10 @@ window.showBadgeDetails = function(badgeId) {
     }
 
     let info = BADGE_INFO[badgeId];
-    let count = userBadges[badgeId];
+    let rawRecord = userBadges[badgeId];
+    let count = typeof rawRecord === 'object' && rawRecord !== null ? rawRecord.valore : rawRecord;
+    let extra = typeof rawRecord === 'object' && rawRecord !== null ? rawRecord.extra : null;
+
     let isUnlocked = count !== undefined && count !== 0 && count !== 9999;
     
     if (info.isSecret && !isUnlocked) return; 
@@ -440,12 +484,15 @@ window.showBadgeDetails = function(badgeId) {
     let recordHtml = "";
     if (isUnlocked) {
         let recordVal = count;
-        if (badgeId === 'scheggia') recordVal = count + "s";
+        if (info.isSpecial) recordVal = extra ? `Sbloccato (${extra})` : "Sbloccato";
+        else if (badgeId === 'scheggia') recordVal = count + "s";
         else if (badgeId === 'highlander') {
             if (count === 1) recordVal = "Sprint (75%)";
             else if (count === 2) recordVal = "ONU (75%)";
             else if (count === 3) recordVal = "Globale (75%)";
         }
+        else recordVal = extra ? `${count} (${extra})` : count;
+        
         recordHtml = `<div style="margin-top:15px; font-size:16px; font-weight:bold; color:#4caf50; letter-spacing:1px;">RECORD ATTUALE: ${recordVal}</div>`;
     } else {
         recordHtml = `<div style="margin-top:15px; font-size:16px; font-weight:bold; color:#f44336; letter-spacing:1px;">NON ANCORA SBLOCCATO</div>`;
@@ -564,7 +611,9 @@ window.renderMedagliere = function() {
     
     Object.keys(BADGE_INFO).forEach(b => {
         let info = BADGE_INFO[b];
-        let count = userBadges[b];
+        let rawRecord = userBadges[b];
+        let count = typeof rawRecord === 'object' && rawRecord !== null ? rawRecord.valore : rawRecord;
+        let extra = typeof rawRecord === 'object' && rawRecord !== null ? rawRecord.extra : null;
         
         if (info.isSecret && (count === undefined || count === 0)) return;
         
@@ -577,7 +626,8 @@ window.renderMedagliere = function() {
                 borderColor = "#4fc3f7"; 
                 opacity = "1"; 
                 bg = "#e1f5fe"; 
-                recordText = "Sbloccato"; 
+                // A capo automatico per le nazioni nei trofei speciali
+                recordText = extra ? `Sbloccato<br><span style="font-size:10px; opacity:0.8;">(${extra})</span>` : "Sbloccato"; 
             }
         } else if (info.isInverse) {
             if (count !== undefined && count <= info.tiers[2]) { color = "#121212"; borderColor = "#ffd700"; opacity = "1"; bg = "#ffd700"; } 
@@ -593,18 +643,28 @@ window.renderMedagliere = function() {
         let headerColor = hasBadge ? (info.isSpecial ? "#01579b" : "#121212") : "#888";
         let descColor = hasBadge ? (info.isSpecial ? "#0288d1" : "#333") : "#555";
         
-        if (b === 'scheggia' && count !== undefined && count !== 9999) recordText = `Record: ${count}s`;
-        if (b === 'highlander' && count !== undefined && count !== 9999) {
-            if (count === 1) recordText = "Record: Sprint";
-            else if (count === 2) recordText = "Record: ONU";
-            else if (count === 3) recordText = "Record: Globale";
+        if (hasBadge && !info.isSpecial) {
+            if (b === 'scheggia') recordText = `Record: ${count}s`;
+            else if (b === 'highlander') {
+                if (count === 1) recordText = "Record: Sprint";
+                else if (count === 2) recordText = "Record: ONU";
+                else if (count === 3) recordText = "Record: Globale";
+            }
+            // A capo automatico per le nazioni nei trofei standard
+            else recordText = extra ? `Record: ${count}<br><span style="font-size:10px; opacity:0.8;">(${extra})</span>` : `Record: ${count}`;
         }
         
-        html += `<div class="medagliere-item" onclick="window.showBadgeDetails('${b}')" style="background-color:${bg}; border:2px solid ${borderColor}; opacity:${opacity}; cursor:pointer; transition:transform 0.1s;">
+        // STILE "ANTI-PATACCA"
+        // Colore dinamico fuso con la carta, velatura leggera, nessun box shadow pesante
+        let customRecordStyle = hasBadge 
+            ? `background: rgba(0, 0, 0, 0.06); color: ${headerColor}; padding: 6px; border-radius: 6px; font-weight: 900; font-size: 13px; line-height: 1.2; width: 90%; margin: auto auto 0 auto; box-shadow: none;`
+            : `background: transparent; color: #555; padding: 4px; font-weight: bold; font-size: 12px; margin: auto auto 0 auto; box-shadow: none;`;
+
+        html += `<div class="medagliere-item" onclick="window.showBadgeDetails('${b}')" style="background-color:${bg}; border:2px solid ${borderColor}; opacity:${opacity}; cursor:pointer; transition:transform 0.1s; display: flex; flex-direction: column;">
                     <div class="medagliere-icon" style="color:${color};">${SVG_ICONS[b]}</div>
                     <div class="medagliere-title" style="color:${headerColor};">${info.title}</div>
-                    <div class="medagliere-desc" style="color:${descColor};">${info.flavor}</div>
-                    <div class="medagliere-record">${recordText}</div>
+                    <div class="medagliere-desc" style="color:${descColor}; margin-bottom: 8px;">${info.flavor}</div>
+                    <div style="${customRecordStyle}">${recordText}</div>
                  </div>`;
     });
     
