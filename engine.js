@@ -3892,7 +3892,7 @@ if (SpeechRecognition) {
     assistantRec = new SpeechRecognition();
     assistantRec.lang = 'it-IT';
     assistantRec.continuous = true;
-    assistantRec.interimResults = false;
+    assistantRec.interimResults = true;
 
     try {
         if (SpeechGrammarList) {
@@ -3955,7 +3955,30 @@ if (SpeechRecognition) {
             }
         }
         
-        // INTERCETTAZIONE MENU PRINCIPALE E LIVELLO SEGRETO
+        let isFinal = event.results[currentIdx].isFinal;
+        if (!isFinal) {
+            // In ascolto in diretta: aggancia SOLO risposte valide e nuove durante il turno attivo
+            let inputElTemp = document.getElementById("answer-input");
+            let inPartita = document.getElementById("start-screen").style.display === "none"
+                && inputElTemp && !inputElTemp.disabled
+                && document.getElementById("next-btn").style.display !== "block"
+                && document.getElementById("continua-btn").style.display !== "block"
+                && !window.isTransitioning;
+
+            if (!inPartita || !parolaDetta) return;
+
+            // Se è già nella combo corrente, aspetta la frase finale (es. "Guinea" -> "Guinea-Bissau")
+            if (comboInserted.map(s => s.toLowerCase()).includes(parolaDetta)) return;
+
+            let testRes = checkSingleAnswer(parolaDetta, currentTurnData, currentLevel);
+            if (testRes.isCorrect) {
+                inputElTemp.value = parolaDetta;
+                processaRisposta();
+            }
+            return;
+        }
+
+	// INTERCETTAZIONE MENU PRINCIPALE E LIVELLO SEGRETO
         if (document.getElementById("start-screen").style.display !== "none") {
             if (parolaDetta.includes("senza mani") || parolaDetta.includes("livello senza mani")) {
                 parla("Livello segreto attivato. Nessuna distrazione visiva.", function() {
@@ -4059,7 +4082,7 @@ if (SpeechRecognition) {
             // Riavvio ISTANTANEO E SILENZIOSO (per dare tempo extra anche nel menu)
             setTimeout(() => {
                 try { assistantRec.start(); } catch(e) {}
-            }, 10);
+            }, 250);
         } else {
             // Spegnimento effettivo se usciamo dalla partita
             if(inputEl && inputEl.placeholder === "🎤 In ascolto...") inputEl.placeholder = "Scrivi la risposta...";
