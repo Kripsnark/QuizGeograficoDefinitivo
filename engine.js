@@ -3892,7 +3892,7 @@ if (SpeechRecognition) {
     assistantRec = new SpeechRecognition();
     assistantRec.lang = 'it-IT';
     assistantRec.continuous = true;
-    assistantRec.interimResults = true;
+    assistantRec.interimResults = false;
 
     try {
         if (SpeechGrammarList) {
