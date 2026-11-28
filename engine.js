@@ -3954,29 +3954,6 @@ if (SpeechRecognition) {
                 break; 
             }
         }
-        
-        let isFinal = event.results[currentIdx].isFinal;
-        if (!isFinal) {
-            // In ascolto in diretta: aggancia SOLO risposte valide e nuove durante il turno attivo
-            let inputElTemp = document.getElementById("answer-input");
-            let inPartita = document.getElementById("start-screen").style.display === "none"
-                && inputElTemp && !inputElTemp.disabled
-                && document.getElementById("next-btn").style.display !== "block"
-                && document.getElementById("continua-btn").style.display !== "block"
-                && !window.isTransitioning;
-
-            if (!inPartita || !parolaDetta) return;
-
-            // Se è già nella combo corrente, aspetta la frase finale (es. "Guinea" -> "Guinea-Bissau")
-            if (comboInserted.map(s => s.toLowerCase()).includes(parolaDetta)) return;
-
-            let testRes = checkSingleAnswer(parolaDetta, currentTurnData, currentLevel);
-            if (testRes.isCorrect) {
-                inputElTemp.value = parolaDetta;
-                processaRisposta();
-            }
-            return;
-        }
 
 	// INTERCETTAZIONE MENU PRINCIPALE E LIVELLO SEGRETO
         if (document.getElementById("start-screen").style.display !== "none") {
