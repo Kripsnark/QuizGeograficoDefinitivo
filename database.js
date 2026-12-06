@@ -26,7 +26,7 @@ BM	Bermuda			Hamilton				Nord America	rosso		emblema nazionale, union jack	x		3
 BT	Bhutan	Buthan		Thimphu	tempo, tv		cina, india	Asia, Subcontinente indiano	giallo, arancione	bianco	drago		taglio diagonale	2
 BY	Bielorussia	*Belarus, velarus		Minsk			russia, ucraina, polonia, lituania, lettonia	Europa	rosso, verde	bianco, rosso			Banda verticale a lato	1
 BO	Bolivia	Olivia		Sucre	*La Paz	Sùcre	perù, brasile, paraguay, argentina, cile	Sud America, Ande, Amazzonia	rosso, giallo, verde		emblema nazionale, animale		strisce orizzontali	1
-BQ	Bonaire	Bon Air, boner, bonheur, on air	Boneèr	Kralendijk	graal dick, cralendic, cra l'endic, tra l'endic, crale, calendar, trein bike, cral e decker, crane bike, cralindick, crane night, crane & decker, cral & dake, canale & dick, crane day, kravindick	Kràlendéic		Nord America, caraibi	giallo, bianco, blu	bianco, rosso	stella	x	stella rossa, taglio diagonale	3
+BQ	Bonaire	Bon Air, boner, bonheur, on air	Boneèr	Kralendijk	graal dick, cralendic, cra l'endic, tra l'endic, crale, calendar, trein bike, cral e decker, crane bike, cralindick, crane night, crane & decker, cral & dake, canale & dick, crane day, kravindick, tra lentate, cra lending, calendario	Kràlendéic		Nord America, caraibi	giallo, bianco, blu	bianco, rosso	stella	x	stella rossa, taglio diagonale	3
 BA	Bosnia ed Erzegovina	Bosnia, Erzegovina		Sarajevo			croazia, serbia, montenegro, mare	Europa, Mediterraneo, Balcani	blu, giallo	bianco	stella		stella bianca, taglio diagonale	1
 BW	Botswana	Suona		Gaborone	Corone		namibia, zambia, zimbabwe, sudafrica	Africa, Africa meridionale	azzurro, bianco, nero				strisce orizzontali	2
 BR	Brasile			Brasilia			uruguay, argentina, paraguay, bolivia, perù, colombia, venezuela, guyana, suriname, guyana francese, mare	Sud America, Amazzonia	verde, giallo, blu	blu, bianco	cerchio, scritta, stella		cerchio blu, lenzuolo verde, stella bianca	1
@@ -55,10 +55,10 @@ HR	Croazia			Zagabria			slovenia, ungheria, serbia, bosnia ed erzegovina, monten
 CU	Cuba			L'Avana	Avana			Nord America, caraibi	rosso, bianco, blu	bianco	stella		triangolo a sinistra rosso, stella bianca	1
 CW	Curaçao	Ciao, Curasao		Willemstad	Dillendstadt			Nord America, caraibi	blu, giallo	bianco	stella	x	strisce orizzontali, stella bianca	3
 DK	Danimarca			Copenaghen			germania, mare	Europa, Europa Settentrionale	rosso, bianco		croce scandinava			1
-DM	Dominica			Roseau	Roso, rousseau			Nord America, caraibi	verde, giallo, nero, bianco, rosso	rosso, verde, viola	uccello, animale, cerchio, croce simmetrica		cerchio rosso	2
+DM	Dominica	Clinica		Roseau	Roso, rousseau			Nord America, caraibi	verde, giallo, nero, bianco, rosso	rosso, verde, viola	uccello, animale, cerchio, croce simmetrica		cerchio rosso	2
 EC	Ecuador			Quito	Tito, guido		colombia, perù, mare	Sud America, Ande, Amazzonia	giallo, blu, rosso		emblema nazionale, animale, uccello		strisce orizzontali	1
 EG	Egitto			Il Cairo	Cairo		israele, sudan, libia, mare	Africa, Africa settentrionale, Mediterraneo	rosso, bianco, nero	giallo	emblema nazionale, aquila		strisce orizzontali	1
-SV	El Salvador	Salvador		San Salvador	s salvador		honduras, guatemala, mare	Nord America, america centrale	blu, bianco		emblema nazionale		strisce orizzontali	2
+SV	El Salvador	Salvador, hotel salvador		San Salvador	s salvador		honduras, guatemala, mare	Nord America, america centrale	blu, bianco		emblema nazionale		strisce orizzontali	2
 AE	Emirati Arabi Uniti	Emirati Arabi, Emirati, mercati arabi uniti, mercati arabi		Abu Dhabi	Abu Dabi		arabia saudita, oman, mare	Asia, Medio Oriente, Penisola Arabica	rosso, verde, bianco, nero				Banda verticale a lato	1
 ER	Eritrea			Asmara			sudan, gibuti, etiopia, mare	africa, africa orientale, Corno d'Africa	rosso, verde, azzurro	giallo	emblema nazionale			2
 EE	Estonia	Tonia		Tallinn			lettonia, russia, mare	Europa, Europa Settentrionale, Paesi Baltici	azzurro, nero, bianco				strisce orizzontali	1
@@ -80,15 +80,15 @@ JP	Giappone			Tokyo				Asia, Asia Orientale	bianco, rosso	rosso	cerchio		cerchio
 GI	Gibilterra			Gibilterra			spagna, mare	europa, mediterraneo, Penisola Iberica	bianco, rosso	rosso	edificio	x	strisce orizzontali	3
 DJ	Gibuti	Tributi		Gibuti	Tributi		eritrea, etiopia, somalia, mare	africa, africa orientale, Corno d'Africa	bianco, azzurro, verde	rosso	stella		triangolo a sinistra bianco, stella rossa	2
 JO	Giordania			Amman			israele, siria, iraq, arabia saudita, mare	Asia, medio oriente	rosso, nero, bianco, verde	bianco	stella		triangolo a sinistra rosso, stella bianca	2
-GR	Grecia			Atene			albania, macedonia del nord, bulgaria, turchia, mare	Europa, Mediterraneo, Balcani	bianco, azzurro		croce simmetrica		Riquadro in alto a sinistra	1
+GR	Grecia			Atene	Pattini		albania, macedonia del nord, bulgaria, turchia, mare	Europa, Mediterraneo, Balcani	bianco, azzurro		croce simmetrica		Riquadro in alto a sinistra	1
 GD	Grenada			Saint George's	st george's, st george, saint george, Giorgis, sangiorgis	Sènt Giorgis		nord america, caraibi	rosso, giallo, verde	rosso, giallo	stella, cerchio		cerchio rosso, stella gialla, cornice perimetrale	2
 GL	Groenlandia			Nuuk	Nuk, nuke, look, muk		canada, mare	nord america	rosso, bianco		cerchio	x	strisce orizzontali	3
 GP	Guadalupa			Basse-Terre	base terra, passe terra, basse e terre			nord america, caraibi	blu, giallo, nero, verde		emblema nazionale, sole	x		3
-GU	Guam	Wham		Hagåtña	Agatnia, agatna, agata, a gatta, la gatta, accatna, a canna, a gadna	Agàt gna		Oceania	blu, rosso		emblema nazionale, albero, palma	x	cornice perimetrale	3
+GU	Guam	Wham		Hagåtña	Agatnia, agatna, agata, a gatta, la gatta, accatna, a canna, a gadna, Agata mia	Agàt gna		Oceania	blu, rosso		emblema nazionale, albero, palma	x	cornice perimetrale	3
 GT	Guatemala			Città del Guatemala	Guatemala		messico, belize, honduras, el salvador, mare	nord america, america centrale	azzurro, bianco		emblema nazionale, arma, animale, uccello		strisce verticali	2
 GG	Guernsey	Guersi		Saint Peter Port	Porto di San Pietro, tempi per port, st peter port, st peter park			Europa, Europa Settentrionale	bianco, rosso, giallo		croce simmetrica	x		3
 GN	Guinea			Conakry	Con Acri, Macri		guinea-bissau, senegal, mali, costa d'avorio, liberia, sierra leone, mare	africa, africa occidentale	rosso, giallo, verde				strisce verticali	2
-GQ	Guinea Equatoriale	Linea equatoriale, Equatoriale, mini equatoriale		ciutad de la paz	*Malabo, la pass, città della pace, dotato della pace, rifiutato della pass, rifiutata della pace, più tardi della pass, risultato della pass, seutad de la bass	Siutaàd de la pas	camerun, gabon, mare	africa, africa centrale, Golfo di Guinea	azzurro, verde, bianco, rosso		emblema nazionale, albero		triangolo a sinistra azzurro	2
+GQ	Guinea Equatoriale	Linea equatoriale, Equatoriale, mini equatoriale		ciutad de la paz	*Malabo, la pass, città della pace, dotato della pace, rifiutato della pass, rifiutata della pace, più tardi della pass, risultato della pass, seutad de la bass, stutag della pass	Siutaàd de la pas	camerun, gabon, mare	africa, africa centrale, Golfo di Guinea	azzurro, verde, bianco, rosso		emblema nazionale, albero		triangolo a sinistra azzurro	2
 GW	Guinea-Bissau	guinea bissau		Bissau			senegal, guinea, mare	africa, africa occidentale	rosso, giallo, verde	nero	stella		stella nera, Banda verticale a lato	2
 GY	Guyana			Georgetown	giorgio town		venezuela, brasile, suriname, mare	Sud America, Amazzonia	rosso, giallo, verde				triangolo a sinistra rosso	2
 GF	Guyana francese	Giuliana francese		Cayenne	caienna	Caièn	suriname, brasile, mare	Sud America, Amazzonia	giallo, verde	rosso	stella	x	stella rossa, taglio diagonale	3
@@ -98,7 +98,7 @@ HK	Hong Kong			Victoria			cina, mare	Asia, Asia Orientale	rosso, bianco	bianco	s
 IN	India			Nuova Delhi	New Delhi		pakistan, cina, nepal, bhutan, bangladesh, myanmar, mare	Asia, Subcontinente indiano	arancione, bianco, verde	blu	cerchio		strisce orizzontali	1
 ID	Indonesia			Giacarta	Nusantara, Jacarta		Malaysia, papua nuova guinea, timor est, mare	Asia, Sud-Est Asiatico	rosso, bianco				strisce orizzontali	1
 GB-ENG	Inghilterra			Londra			galles, scozia, mare	Europa, Europa Settentrionale	bianco, rosso		croce simmetrica	x		3
-IR	Iran			Teheran			iraq, turchia, azerbaigian, armenia, turkmenistan, afghanistan, pakistan, mare	Asia, Medio Oriente	verde, bianco, rosso	rosso	emblema nazionale		strisce orizzontali	1
+IR	Iran			Teheran	Veran		iraq, turchia, azerbaigian, armenia, turkmenistan, afghanistan, pakistan, mare	Asia, Medio Oriente	verde, bianco, rosso	rosso	emblema nazionale		strisce orizzontali	1
 IQ	Iraq			Bagdad			kuwait, arabia saudita, giordania, siria, turchia, iran, mare	Asia, Medio Oriente	rosso, bianco, nero	verde	scritta		strisce orizzontali	1
 IE	Irlanda			Dublino			regno unito, mare	Europa, Europa Settentrionale	verde, bianco, arancione				strisce verticali	1
 GB-NIR	Irlanda del Nord	nord irlanda		Belfast			irlanda, mare	Europa, Europa Settentrionale	bianco, rosso		emblema nazionale, corona	x		3
@@ -131,7 +131,7 @@ LS	Lesotho	Esodo		Maseru	Masero		sudafrica	africa, africa meridionale	blu, bianc
 LV	Lettonia			Riga			lituania, estonia, bielorussia, russia, mare	Europa, Europa Settentrionale, Paesi Baltici	rosso, bianco				strisce orizzontali	1
 LB	Libano			Beirut			israele, siria, mare	Asia, medio oriente	rosso, bianco, verde	verde	albero		strisce orizzontali	1
 LR	Liberia			Monrovia	Con rovia		costa d'avorio, guinea, sierra leone, mare	africa, africa occidentale	bianco, rosso, blu	bianco	stella		stella bianca, Riquadro in alto a sinistra	2
-LY	Libia			Tripoli			tunisia, algeria, niger, ciad, sudan, egitto, mare	Africa, Africa settentrionale, Mediterraneo	rosso, nero, verde	bianco	mezzaluna, stella		strisce orizzontali, mezzaluna bianca, stella bianca	1
+LY	Libia			Tripoli	Empoli		tunisia, algeria, niger, ciad, sudan, egitto, mare	Africa, Africa settentrionale, Mediterraneo	rosso, nero, verde	bianco	mezzaluna, stella		strisce orizzontali, mezzaluna bianca, stella bianca	1
 LI	Liechtenstein	lictenstain, frankenstein		Vaduz	Vadux		austria, svizzera	europa	blu, rosso	giallo	corona		strisce orizzontali	2
 LT	Lituania			Vilnius			russia, lettonia, bielorussia, polonia, mare	Europa, Europa Settentrionale, Paesi Baltici	giallo, verde, rosso				strisce orizzontali	1
 LU	Lussemburgo			Lussemburgo			belgio, germania, francia	Europa, Benelux	azzurro, bianco, rosso				strisce orizzontali	2
@@ -145,12 +145,12 @@ ML	Mali	Mari		Bamako			algeria, niger, burkina faso, costa d'avorio, guinea, sen
 MT	Malta			La Valletta	Valletta			Europa, Mediterraneo	bianco, rosso		croce simmetrica		strisce verticali	1
 MA	Marocco	Rocco		Rabat			spagna, algeria, mauritania, mare	Africa, Africa settentrionale, Mediterraneo	rosso, verde	verde	stella		stella verde, lenzuolo rosso	1
 MQ	Martinica			Fort-de-France	Fort de France, ford e franz, ford france	Fòrt de France		nord america, caraibi	rosso, verde, nero			x	triangolo a sinistra rosso	3
-MR	Mauritania			Nouakchott	Nuakchot, No rock shot, Workshop, mokchott		algeria, marocco, mali, senegal, mare	africa, africa occidentale	rosso, verde	giallo	mezzaluna, stella		strisce orizzontali, mezzaluna gialla, stella gialla	2
+MR	Mauritania			Nouakchott	Nuakchot, No rock shot, Workshop, mokchott, nuarcot		algeria, marocco, mali, senegal, mare	africa, africa occidentale	rosso, verde	giallo	mezzaluna, stella		strisce orizzontali, mezzaluna gialla, stella gialla	2
 MU	Mauritius	Maurizio, Maurizius		Port Louis	Porti Lui			africa, africa orientale	rosso, blu, giallo, verde				strisce orizzontali	2
 YT	Mayotte	Maiott, Mariott, Mariotti, Mylot		Mamoudzou	Mamodzu, Mamotzu, ma mozu, mahmood	Mamòdzu		africa, africa orientale	bianco, rosso, blu		emblema nazionale, animale, scritta, mezzaluna	x	mezzaluna bianca, lenzuolo bianco	3
 MX	Messico	Mexico		Città del Messico	Messico		stati uniti d'America, guatemala, belize, mare	nord america, america centrale	verde, bianco, rosso		emblema nazionale, aquila, uccello, animale		strisce verticali	1
 MD	Moldavia			Chișinău	kiscinao, kishinau	Kiscinàu	ucraina, romania	europa	blu, giallo, rosso		emblema nazionale, aquila		strisce verticali	2
-MN	Mongolia			Ulan Bator	Ulanbatar		russia, cina	Asia, Asia Orientale	rosso, blu	giallo	emblema nazionale		strisce verticali	2
+MN	Mongolia			Ulan Bator	Ulanbatar, lambathor		russia, cina	Asia, Asia Orientale	rosso, blu	giallo	emblema nazionale		strisce verticali	2
 ME	Montenegro			Podgorica			croazia, bosnia ed erzegovina, serbia, albania, kosovo, mare	Europa, Mediterraneo, Balcani	rosso, giallo	giallo	emblema nazionale, aquila, corona		cornice perimetrale	1
 MS	Montserrat			Plymouth	Plymuth, Plasmat			nord america, caraibi	blu		emblema nazionale, persona, union jack	x		3
 MZ	Mozambico	lambico, zambico		Maputo			sudafrica, eswatini, zimbabwe, zambia, malawi, tanzania, mare	africa, africa orientale	rosso, verde, nero, giallo, bianco		stella, emblema nazionale, arma, arma da fuoco		triangolo a sinistra rosso, stella gialla	2
@@ -182,7 +182,7 @@ MC	Principato di Monaco	*Monaco		Monaco			francia, mare	Europa, Mediterraneo	ros
 QA	Qatar			Doha			arabia saudita, mare	Asia, Medio Oriente, Penisola Arabica	bianco, rosso				Linea a zigzag	1
 GB	Regno Unito	*Gran Bretagna, UK, GB		Londra			irlanda, mare	Europa, Europa Settentrionale	blu, rosso, bianco		union jack			1
 CF	Repubblica Centrafricana	Rep Centrafricana, centro africana		Bangui	Langui, bottega		ciad, sudan, sudan del sud, repubblica democratica del congo, congo, camerun	africa, africa centrale	blu, bianco, verde, giallo, rosso	giallo	stella		stella gialla	2
-CD	Repubblica Democratica del Congo	Rep Dem Congo, Rep democratica Congo, Repubblica democratica Congo		Kinshasa			congo, repubblica centrafricana, sudan del sud, uganda, ruanda, burundi, tanzania, zambia, angola, mare	africa, africa centrale	azzurro, giallo, rosso	giallo	stella		stella gialla, taglio diagonale	1
+CD	Repubblica Democratica del Congo	Rep Dem Congo, Rep democratica Congo, Repubblica democratica Congo		Kinshasa	Casa		congo, repubblica centrafricana, sudan del sud, uganda, ruanda, burundi, tanzania, zambia, angola, mare	africa, africa centrale	azzurro, giallo, rosso	giallo	stella		stella gialla, taglio diagonale	1
 SM	Repubblica di San Marino	*San Marino		Città di San Marino	San Marino		Italia	europa	bianco, azzurro		emblema nazionale, corona		strisce orizzontali	2
 DO	Repubblica Dominicana	Rep Dominicana, dominicana		Santo Domingo	domingo		haiti, mare	Nord America, caraibi	blu, bianco, rosso		emblema nazionale			1
 RE	Riunione	Reunion		Saint-Denis	S Denis, Saint Denis, San Denis	Sènt Denì		africa, africa orientale	blu, rosso, giallo			x	Spicchi radiali	3
