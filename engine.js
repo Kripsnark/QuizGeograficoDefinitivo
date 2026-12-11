@@ -540,6 +540,7 @@ window.startRecuperoGame = function() {
             endlessVittoriaSbloccata = false;
             window.pendingVictory = false;
             window.pendingDefeat = false;
+	    window.audaceNamesCount = 0;
             nextBtn.innerText = "PROSSIMA DOMANDA ➔";
             
             document.getElementById("ritirati-btn").style.display = "none";
@@ -1944,6 +1945,7 @@ td.buildQuestionText = (num) => {
             if(timerState === "active") return;
             timerState = "active";
             clearTimeout(readingTimeout);
+	    clearInterval(mainTimerInterval);
             window.lastVibeSecond = null;
             
             timerBar.style.backgroundColor = "#4caf50";
@@ -2597,6 +2599,7 @@ function processaRisposta() {
                 puntiGuadagnati *= 2; 
                 badgeText += "⭐ OTTIMA SCELTA! (Bonus Audacia x2)<br>";
                 badgeBorder = "#ffd700";
+                window.audaceNamesCount = (window.audaceNamesCount || 0) + 1;
             }
             if (isLazy) {
                 puntiGuadagnati = Math.floor(puntiGuadagnati / 2);
@@ -2751,6 +2754,7 @@ function processaRisposta() {
 }
 
 function eseguiValidazioneMultipla(isTimeout = false) {
+    if (inputEl.disabled || document.getElementById("game-over-screen").style.display === "flex") return;
     totalActiveTimeMs += (Date.now() - turnStartTime);
     let useTimer = (currentLevel === 4 || currentLevel === 6 || (currentLevel === 5 && customConfig.timer));
     let pct = useTimer ? (activeTimeLeft / activeTimeTotal) * 100 : 100;
@@ -2865,7 +2869,11 @@ function eseguiValidazioneMultipla(isTimeout = false) {
             matchedCountriesInfos.forEach(info => {
                 let sigla = info.matchedCountry.sigla; let dName = capitalize(info.matchedCountry.nome); let p = pointsPerCountry;
                 if (isL5Relax && nazioniUsate.includes(sigla) && currentTurnData.maxPossible > currentTurnData.numReq + 2) { p = p / 2; lazyNames.push(dName); }
-                if (virtualLevel < 3 && info.matchedCountry.livello > virtualLevel) { p = p * 2; audaceNames.push(dName); }
+                if (virtualLevel < 3 && info.matchedCountry.livello > virtualLevel) {
+                    p = p * 2;
+                    audaceNames.push(dName);
+                    window.audaceNamesCount = (window.audaceNamesCount || 0) + 1;
+                }
                 if (!nazioniUsate.includes(sigla)) nazioniUsate.push(sigla); 
                 puntiRound += p;
             });
@@ -3759,6 +3767,7 @@ function creaBottoneAssistente() {
             
             gestisciSchermo(false); // Rilascia il blocco dello schermo
             synth.cancel(); // Zittisce all'istante eventuali letture del robot in corso
+            clearTimeout(window.micRestartTimeout);
             
             if (assistantRec) {
                 try { assistantRec.stop(); } catch(e) {}
@@ -3786,6 +3795,8 @@ window.speechUtterances = []; // TRUCCO: Evita che il browser mobile cancelli la
 function parla(testo, callbackTermine, force = false, customSpeed = null) {
     if (!voiceModeActive && !force) return;
     synth.cancel(); 
+    clearTimeout(window.micRestartTimeout);
+    if (assistantRec && isListening) { try { assistantRec.stop(); isListening = false; } catch(e) {} }
     
     // Rimuove i tag HTML e gli asterischi dei nomi ufficiali
     let testoPulito = testo.replace(/<[^>]*>?/gm, '').replace(/\*/g, '');
@@ -3810,9 +3821,7 @@ function parla(testo, callbackTermine, force = false, customSpeed = null) {
             'U': 'Udine', 'V': 'Verona', 'W': 'Whisky', 'X': 'Xilofono', 'Y': 'Yogurt', 'Z': 'Zara'
         };
         return `${prefisso}${lettera}, come ${alfabetoTelefonico[lettera]}`;
-    });
-
-    // 3. INIEZIONE CORREZIONE FONETICA DAL DATABASE
+    });    // 3. INIEZIONE CORREZIONE FONETICA DAL DATABASE
     if (typeof globalDb !== 'undefined') {
         let sostituzioni = [];
         
@@ -3864,7 +3873,7 @@ function parla(testo, callbackTermine, force = false, customSpeed = null) {
         utterance.onend = eseguiCallback;
         utterance.onerror = eseguiCallback;
         
-        let tempoDiLetturaStimato = (testoPulito.length * 85) + 1500; 
+        let tempoDiLetturaStimato = (testoPulito.length * 110) + 3000; 
         setTimeout(eseguiCallback, tempoDiLetturaStimato);
     }
     
@@ -4056,9 +4065,11 @@ if (SpeechRecognition) {
         let isStartScreen = document.getElementById("start-screen") && document.getElementById("start-screen").style.display === "flex";
         
         if (voiceModeActive && !window.speechSynthesis.speaking && (gameIsActive || waitContinua || isStartScreen) && !waitNext && !window.pendingDefeat && !window.pendingVictory) {
-            // Riavvio ISTANTANEO E SILENZIOSO (per dare tempo extra anche nel menu)
-            setTimeout(() => {
-                try { assistantRec.start(); } catch(e) {}
+            clearTimeout(window.micRestartTimeout);
+            window.micRestartTimeout = setTimeout(() => {
+                if (voiceModeActive && !window.speechSynthesis.speaking && !window.isTransitioning) {
+                    try { assistantRec.start(); } catch(e) {}
+                }
             }, 250);
         } else {
             // Spegnimento effettivo se usciamo dalla partita
@@ -4408,7 +4419,7 @@ if (!window.voiceHooksAdded) {
             origParla(testo, safeCallback, force, customSpeed);
             
             if (callback) {
-                let tempoSicurezza = (testo.length * 80) + 1500;
+                let tempoSicurezza = (testo.length * 110) + 3000;
                 setTimeout(safeCallback, tempoSicurezza);
             }
         };
