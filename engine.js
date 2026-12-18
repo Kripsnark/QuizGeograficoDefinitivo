@@ -4272,7 +4272,7 @@ if (!window.voiceHooksAdded) {
                 if (badgeTesto.includes("grazia")) testoEsatto = `Tempo scaduto, ma ti salva la grazia! Più ${puntiGuadagnati} punti.`;
                 else {
                     if (badgeTesto.includes("fotofinish")) frasiExtra.push("Salvo al fotofinisc.");
-                    if (badgeTesto.includes("audacia")) frasiExtra.push("Bonus audacia, punti raddoppiati.");
+                    if (badgeTesto.includes("audacia")) frasiExtra.push("Punti raddoppiati per audacia.");
                     if (badgeTesto.includes("pigrizia") || badgeTesto.includes("déjà vu")) frasiExtra.push("Punteggio dimezzato per pigrizia.");
                 }
                 
@@ -4351,7 +4351,7 @@ if (!window.voiceHooksAdded) {
                     testoEsatto = (currentLevel === 6 || currentLevel === 8) ? "Tempo scaduto, ma ti salva la grazia!" : `Tempo scaduto, ma ti salva la grazia! Più ${puntiGuadagnati} punti.`;
                 } else {
                     if (badgeTesto.includes("fotofinish")) frasiExtra.push("Salvo al fotofinisc.");
-                    if (badgeTesto.includes("audacia")) frasiExtra.push("Bonus audacia, punti raddoppiati.");
+                    if (badgeTesto.includes("audacia")) frasiExtra.push("Punti raddoppiati per audacia.");
                     if (badgeTesto.includes("pigrizia") || badgeTesto.includes("déjà vu")) frasiExtra.push("Punteggio dimezzato per pigrizia.");
                 }
                 
