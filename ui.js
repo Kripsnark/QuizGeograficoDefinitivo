@@ -639,7 +639,7 @@ window.switchLevelTab = function(lvl) {
                 let count = typeof recordItem === 'object' && recordItem !== null ? recordItem.valore : recordItem;
                 let extra = typeof recordItem === 'object' && recordItem !== null ? recordItem.extra : null;
                 
-                let isUnlocked = count !== undefined && count !== 0 && count !== 9999;
+                let isUnlocked = count !== undefined && (info.isInverse ? count !== 9999 : count !== 0);
                 
                 if (!isUnlocked) return;
 
